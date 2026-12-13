@@ -1,0 +1,6 @@
+[
+{"id":"98729545-a093-46ce-8746-3e892d637da5","createdAt":"2026-11-10T19:01:05.668539+00:00","updatedAt":"2026-11-10T19:01:05.668539+00:00","visibility":"public","data":{"day":1,"hero":"Rami","name":"felo","score":429,"zones":3,"seconds":114,"_createdBy":"506d6a79-0b9e-433a-b7cc-7552d2258171"}},
+{"id":"ca994434-9323-443b-bfd1-175d0dacbf49","createdAt":"2026-11-10T19:14:57.72441+00:00","updatedAt":"2026-11-10T19:14:57.72441+00:00","visibility":"public","data":{"day":1,"hero":"Rami","name":"king","score":461,"zones":4,"seconds":61,"_createdBy":"d32de0c8-e711-4058-87de-265a838f36b3"}},
+{"id":"9b51f598-60c5-4b33-8691-4c6a7e778bf5","createdAt":"2026-11-10T20:18:09.027624+00:00","updatedAt":"2026-11-10T20:18:09.027624+00:00","visibility":"public","data":{"day":1,"hero":"Sahar","name":"king","score":2853,"zones":5,"seconds":177,"_createdBy":"eec01093-d37f-464d-bf2b-0e479579865d"}},
+{"id":"9663ca90-61f9-4fee-a665-4120474a9db1","createdAt":"2026-11-17T15:05:16.987538+00:00","updatedAt":"2026-11-17T15:05:16.987538+00:00","visibility":"public","data":{"day":1,"hero":"Rami","name":"king","score":258,"zones":3,"seconds":27,"_createdBy":"eec01093-d37f-464d-bf2b-0e479579865d"}}
+]
